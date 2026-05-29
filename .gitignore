@@ -1,0 +1,6 @@
+*.csv
+*.zip
+*.png
+__pycache__/
+*.pyc
+train/
